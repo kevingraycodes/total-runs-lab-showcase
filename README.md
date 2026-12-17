@@ -56,6 +56,9 @@ flowchart TD
     I --> J[Interactive dashboard]
 ```
 
+[SQL Example: Pregame Cutoff Handling](examples/pregame_cutoff.sql)
+
+
 ## Engineering decisions
 
 - **Preserve history.** I designed a 20-table MySQL schema that separates games, teams and venues from time-stamped observations. Each game can have multiple pitcher, weather and market snapshots.
